@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "url": "https://reorder-alert-mysuger20f.github.io/tasbeeh/tasbeeh-v15.apk",
-  "notes": "الشرح بقى عربي وإنجليزي بمفتاح لغة، والعدّ بزراير الصوت مستقل عن شاشة القفل."
+  "versionCode": 13,
+  "versionName": "2.2",
+  "url": "https://reorder-alert-mysuger20f.github.io/tasbeeh/tasbeeh-v16.apk",
+  "notes": "شاشة تشخيص جديدة تقول سبب عدم العدّ، عدّ بالضغط المستمر بيشتغل حتى لو التليفون نايم، مدة الضغط بقت بأجزاء من الثانية، والتطبيق كله عربي/إنجليزي."
 }
