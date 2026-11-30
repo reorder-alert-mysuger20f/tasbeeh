@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "url": "https://reorder-alert-mysuger20f.github.io/tasbeeh/tasbeeh-v18.apk",
-  "notes": "إصلاح مهم: زراير الصوت بقت عادية تمامًا (مفيش تعليق ولا تأخير) والعدّ بيحصل بس عند الضغط المستمر. وكمان حبة شاشة القفل والآيات والسجل والتشخيص."
+  "versionCode": 16,
+  "versionName": "2.5",
+  "url": "https://reorder-alert-mysuger20f.github.io/tasbeeh/tasbeeh-v19.apk",
+  "notes": "شاشة \"عن التطبيق\" فيها اسم المطور ووسائل التواصل والإصدار، مع إصلاح زراير الصوت (مفيش تعليق) وحبة شاشة القفل والآيات والسجل."
 }
