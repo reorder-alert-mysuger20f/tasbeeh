@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "url": "https://reorder-alert-mysuger20f.github.io/tasbeeh/tasbeeh-v13.apk",
-  "notes": "خطوة السماح بالإعدادات المقيّدة (Allow restricted settings) في الشرح، وزرار يفتح معلومات التطبيق، بالإضافة للمشاركة والضغط المستمر."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "url": "https://reorder-alert-mysuger20f.github.io/tasbeeh/tasbeeh-v14.apk",
+  "notes": "العدّ بزراير الصوت والتليفون مقفول شغال مستقل عن خيار شاشة القفل (والخيار بقى مقفول افتراضيًا)، وتحسينات العدّ من غير إمكانية الوصول."
 }
