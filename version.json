@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "url": "https://reorder-alert-mysuger20f.github.io/tasbeeh/tasbeeh-v19.apk",
-  "notes": "شاشة \"عن التطبيق\" فيها اسم المطور ووسائل التواصل والإصدار، مع إصلاح زراير الصوت (مفيش تعليق) وحبة شاشة القفل والآيات والسجل."
+  "versionCode": 17,
+  "versionName": "2.6",
+  "url": "https://reorder-alert-mysuger20f.github.io/tasbeeh/tasbeeh-v20.apk",
+  "notes": "وضع الشاشة السوداء كبديل لو زراير الصوت مش بتوصل، وشاشة التشخيص بقت في أول الإعدادات، وإصلاح مدة الضغط (بقت بالثانية الصح من لحظة الدوسة للسيب)."
 }
